@@ -12,3 +12,5 @@ Automate irrigation of home vegetable garden
 * Arduino UNO Wifi board
 * Relay Shield for Arduino
 * Soil moisture sensor
+* Water Pump
+* 9 Volt Supply
