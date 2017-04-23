@@ -1,4 +1,4 @@
-# Irrigation Project V1
+# Irrigation Project Prototype
 
 ## Goal
 
